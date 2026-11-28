@@ -1,0 +1,84 @@
+Projects, Internships & Ahmedabad 
+Companies Plan
+Nov 24, 2026  ·  @Dhruv Prajapati
+When to start projects
+Don't wait for the whole roadmap: start building as soon as you finish Pandas, visualization
+and EDA.
+1. Project 1, EDA on a Kaggle dataset: start right after Pandas and Seaborn, even this
+semester.
+2. Project 2, end-to-end ML: start once scikit-learn, model evaluation and feature
+engineering are done. Deploy it with FastAPI and Docker.
+3. Project 3, NLP, and Project 4, RAG chatbot: start after deep learning and NLP basics.
+When to start applying
+Apply once you have two solid projects, one of them deployed. By your plan that is around
+the end of Sem 4.
+Minimum to apply for DS internships: Python, SQL, Pandas, EDA, scikit-learn, 2 solid
+projects (one deployed), and a clean GitHub.
+Realistic first target: the summer break of 2027 (after Sem 4), at small startups and
+local IT companies.
+Stronger target: Sem 5 or 6, once your DL, NLP and RAG projects are done.
+Competition: many postings are written for final-year students and freshers, and one
+Sparks to Ideas listing had over 500 applicants. As a 2nd or 3rd year student, your
+projects and GitHub must carry your application, so apply widely and expect
+rejections.
+Ahmedabad companies seen hiring
+Five Ahmedabad companies had live AI/ML or data science internship postings when I
+searched on 24 Nov 2026; confirm each on its own careers page before applying.
+Projects, Internships & Ahmedabad Companies Plan
+Page 1 of 3Other Ahmedabad companies to target
+A 2024 Built In list names IBM, Arrow Electronics, Nettyfy Technologies, Growexx and
+Nevina Infotech as machine learning companies in Ahmedabad.
+From my own knowledge, these Ahmedabad IT firms are also worth trying, but I have not
+checked their current openings: eInfochips, Simform, Crest Data Systems, Cygnet
+Infotech, Brainvire, Bacancy, Openxcell, Radixweb, WeblineIndia, Mindinventory, Space-O,
+Anblicks, Sigma Solve.
+Caution: some aggregator pages list big names like Wipro, Infosys, EY or Sarvam AI for
+Ahmedabad internships, but they look auto-generated. Confirm on the company's official
+careers page before relying on them.
+Where to apply
+Use several channels at once, because small Ahmedabad companies post in different
+places.
+Internshala, LinkedIn, foundit and Naukri for open postings
+Wellfound for startups
+Company career pages directly
+Company Role seen Why it fits
+Sparks to Ideas Data Science / AI-ML intern Tools match your roadmap: Python,
+NumPy, Pandas, Matplotlib, Seaborn,
+scikit-learn, SQL
+Techify Solutions AI/ML trainee, 6 months Possible full-time conversion; basic
+ML with Python, TensorFlow or
+PyTorch, Pandas
+Tatvic Data Science technical
+trainee, 6 months
+Analytics company, internship plus
+full-time path
+ScaleTech
+Solutions
+AI/ML intern, 2026 passouts Watch for their next batch
+MagikKraft AI/ML intern Startup setting at IIMA Ventures
+Projects, Internships & Ahmedabad Companies Plan
+Page 2 of 3LinkedIn messages to engineers and HR at Ahmedabad companies, with your GitHub
+link in the first message
+Your college placement cell
+Practical tips
+Apply early and often, and treat your first internship as a stepping stone to GenAI roles in
+Sem 5.
+Apply in batches: send 10 to 15 applications a week once you are ready, each with a
+short note linking your best project.
+Tailor your resume to the tools in each posting, for example SQL and Power BI for
+analyst roles.
+Accept a low-stipend first internship: many Ahmedabad listings start at ₹5,000 to
+20,000 per month, and the experience matters more.
+Start before you feel fully ready: interview practice is a skill in itself.
+Sources
+These came from web search results on 24 Nov 2026; I did not open each full page, so
+verify details on the company site.
+Sparks to Ideas, data science developer posting
+Sparks to Ideas, DS-ML internship posting
+Techify Solutions, AI/ML trainee
+Tatvic, Data Science technical trainee
+ScaleTech Solutions, AI/ML interns
+MagikKraft, AI/ML intern
+Built In, machine learning companies in Ahmedabad
+Projects, Internships & Ahmedabad Companies Plan
+Page 3 of 3
