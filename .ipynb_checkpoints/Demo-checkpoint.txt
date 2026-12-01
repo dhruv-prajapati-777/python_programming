@@ -1,0 +1,2 @@
+Collage : LJ University.gineering
+learning NumPy,Pandas & Python.
